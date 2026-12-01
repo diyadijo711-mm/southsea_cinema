@@ -100,13 +100,15 @@ class _MovieListingState extends State<MovieListing> {
             //debug code
                 Row(
                   children: [
-                    Text(
-                      'Current order subtotal for ${widget.movie.title}:',
-                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    Expanded(
+                      child: Text(
+                        'Current order subtotal for ${widget.movie.title}:',
+                        style: const TextStyle(fontWeight: FontWeight.bold),
+                      ),
                     ),
                     const SizedBox(width: 8),
                     Text(
-                      '£$widget.movie.price * _ticketQuantity', // <--- THIS IS THE BUG
+                      '£${(widget.movie.price * _ticketQuantity).toStringAsFixed(2)}',
                       style: const TextStyle(fontWeight: FontWeight.bold),
                     ),
                   ],
