@@ -97,6 +97,22 @@ class _MovieListingState extends State<MovieListing> {
                     const SizedBox(width: 16),
                   ],
                 ),
+            //debug code
+                Row(
+                  children: [
+                    Text(
+                      'Current order subtotal for ${widget.movie.title}:',
+                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      '£$widget.movie.price * _ticketQuantity', // <--- THIS IS THE BUG
+                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+            //
                 Padding(
                   padding: const EdgeInsets.only(top: 2),
                   child: ElevatedButton(
