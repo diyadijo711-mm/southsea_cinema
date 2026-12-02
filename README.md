@@ -18,19 +18,19 @@ A Flutter application for browsing Southsea Cinema films and adding tickets to a
 
 ### Home
 
-<!-- Add a screenshot of the home screen here. -->
+![A pic of the menu](images/HomeView.png)
 
 ### Film details
 
-<!-- Add a screenshot of the film details screen here. -->
+![A pic of the film](images/FimDetail.png)
 
 ### Basket
 
-<!-- Add a screenshot of the basket screen here. -->
+![A pic of the basket](images/BasketView.png)
 
 ### Settings
 
-<!-- Add a screenshot of the settings screen here. -->
+![A pic of the setting](images/SettingView.png)
 
 ## How to Run
 

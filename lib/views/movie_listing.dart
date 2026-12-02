@@ -97,7 +97,7 @@ class _MovieListingState extends State<MovieListing> {
                     const SizedBox(width: 16),
                   ],
                 ),
-            //debug code
+            
                 Row(
                   children: [
                     Expanded(
@@ -114,7 +114,7 @@ class _MovieListingState extends State<MovieListing> {
                   ],
                 ),
                 const SizedBox(height: 12),
-            //
+            
                 Padding(
                   padding: const EdgeInsets.only(top: 2),
                   child: ElevatedButton(
